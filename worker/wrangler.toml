@@ -1,0 +1,28 @@
+name = "tempmail-indo"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = [ "nodejs_compat" ]
+keep_vars = true
+
+[assets]
+directory = "../static/"
+binding = "ASSETS"
+run_worker_first = true
+
+[vars]
+TITLE = "Kotak Kilat - Email Sementara Indonesia"
+PREFIX = ""
+DEFAULT_DOMAINS = ["arnlxb.my.id", "arnol.my.id"]
+DOMAINS = ["arnlxb.my.id", "arnol.my.id"]
+BLACK_LIST = ""
+ENABLE_USER_CREATE_EMAIL = true
+ENABLE_USER_DELETE_EMAIL = true
+ENABLE_AUTO_REPLY = false
+ENABLE_CHECK_JUNK_MAIL = false
+DISABLE_SHOW_GITHUB = true
+ANNOUNCEMENT = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "temp-email-db"
+database_id = "e5afde9b-09da-4a54-b737-b78d4d8c6ea6"
