@@ -10,7 +10,7 @@ binding = "ASSETS"
 run_worker_first = true
 
 [vars]
-TITLE = "Kotak Kilat - Email Sementara Indonesia"
+TITLE = "Kotak Kilat -Temp Mail"
 PREFIX = ""
 DEFAULT_DOMAINS = ["arnlxb.my.id", "arnol.my.id"]
 DOMAINS = ["arnlxb.my.id", "arnol.my.id"]
